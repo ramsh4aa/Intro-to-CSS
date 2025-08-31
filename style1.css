@@ -1,0 +1,22 @@
+.odd{
+    background-color:pink;  /*or rgb(255, 167, 167)*/
+    color:black;
+    font:verdana, sans-serif;
+    font-size:18px;
+}
+#even{
+    color:#0000ff;
+    font-size:32px;
+}
+
+.smth{
+    background-color:pink;
+    color:black;
+    font-size:24px;
+}
+
+#idk{
+    background-color:#00ff00;
+    color:black;
+    font-size:24px;
+}

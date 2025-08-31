@@ -1,0 +1,9 @@
+.avatar.proportioned {  /*the woman part*/
+  height: auto; 
+  width: 300px;
+}
+
+.avatar.distorted {  /*the man part*/
+  height: 400px;
+  width: 200px;
+}
